@@ -1,0 +1,14 @@
+WHAT I'M LOOKING FOR
+(Edit these lines. The AI reads them when it scores each job.)
+- Roles: Python developer, backend developer, junior software engineer
+- Experience level: fresher / 0-2 years
+- Location: based in Pune. Happy with Pune, Bangalore, Hyderabad or fully remote.
+- Salary: at least 4 LPA
+- Not interested in: unpaid internships, pure sales roles, night shifts
+
+MY RESUME
+PASTE YOUR RESUME HERE
+(Delete the line above and this line, then paste your full resume text.
+Open your resume PDF or Word file, press Cmd+A to select everything,
+Cmd+C to copy, then Cmd+V to paste it here. Plain text is fine; the
+formatting doesn't matter.)

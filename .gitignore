@@ -1,0 +1,7 @@
+# Never upload these: they hold your secret keys and personal data
+config.env
+resume.txt
+data/
+results/
+venv/
+__pycache__/

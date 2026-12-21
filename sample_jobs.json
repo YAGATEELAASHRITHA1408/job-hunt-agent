@@ -1,0 +1,68 @@
+[
+  {
+    "id": "demo-1",
+    "title": "Junior Python Developer",
+    "company": "Nimbus Analytics (sample)",
+    "location": "Pune, Maharashtra",
+    "salary": "₹4.5 - 6.5 LPA",
+    "posted": "2026-12-17",
+    "url": "https://example.com/jobs/demo-1",
+    "description": "We are hiring a Junior Python Developer (0-2 years) to build internal data tools. You will write Python scripts and REST APIs with Flask or FastAPI, work with PostgreSQL, and use Git daily. Nice to have: pandas, basic Docker, any cloud exposure. Freshers with strong projects are welcome. Hybrid, 3 days a week in our Pune office.",
+    "source": "Sample"
+  },
+  {
+    "id": "demo-2",
+    "title": "Senior Backend Engineer (Go)",
+    "company": "Kestrel Fintech (sample)",
+    "location": "Bangalore, Karnataka",
+    "salary": "₹30 - 45 LPA",
+    "posted": "2026-12-16",
+    "url": "https://example.com/jobs/demo-2",
+    "description": "Looking for a Senior Backend Engineer with 6+ years of experience building high-throughput payment systems in Go. Deep knowledge of Kafka, Kubernetes, distributed systems design, and PCI-DSS compliance required. You will lead a team of 4 engineers and own system architecture.",
+    "source": "Sample"
+  },
+  {
+    "id": "demo-3",
+    "title": "Python Backend Developer - Remote",
+    "company": "Bluepeak Software (sample)",
+    "location": "Remote (Worldwide)",
+    "salary": "",
+    "posted": "2026-12-18",
+    "url": "https://example.com/jobs/demo-3",
+    "description": "Fully remote team building a SaaS scheduling product. 1-3 years of Python experience, Django or FastAPI, SQL, writing tests with pytest. Good written English for async communication. We value side projects and open-source contributions.",
+    "source": "Sample"
+  },
+  {
+    "id": "demo-4",
+    "title": "Inside Sales Executive",
+    "company": "Tealeaf Commerce (sample)",
+    "location": "Hyderabad, Telangana",
+    "salary": "₹3 LPA + incentives",
+    "posted": "2026-12-15",
+    "url": "https://example.com/jobs/demo-4",
+    "description": "Make 80+ outbound calls per day to small businesses, explain our e-commerce plans and close deals. Night shift to cover US customers. Fluency in English and Hindi required. No technical skills needed.",
+    "source": "Sample"
+  },
+  {
+    "id": "demo-5",
+    "title": "Data Analyst Trainee",
+    "company": "Saffron Health Tech (sample)",
+    "location": "Bangalore, Karnataka",
+    "salary": "₹4 - 5 LPA",
+    "posted": "2026-12-18",
+    "url": "https://example.com/jobs/demo-5",
+    "description": "Trainee role for recent graduates. Clean and analyse hospital operations data using SQL, Excel and Python (pandas). Build dashboards in Power BI. Training provided for 3 months. Strong communication skills needed to present findings to managers.",
+    "source": "Sample"
+  },
+  {
+    "id": "demo-6",
+    "title": "Software Engineer I - Automation",
+    "company": "Orbitline Logistics (sample)",
+    "location": "Pune, Maharashtra",
+    "salary": "",
+    "posted": "2026-12-14",
+    "url": "https://example.com/jobs/demo-6",
+    "description": "Automate warehouse workflows with Python. Write scripts that integrate with third-party APIs, schedule jobs, and generate reports. 0-2 years of experience. Knowledge of Linux command line, Git, and basic SQL. Bonus: Selenium or Playwright for browser automation.",
+    "source": "Sample"
+  }
+]
