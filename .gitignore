@@ -3,5 +3,11 @@ config.env
 resume.txt
 data/
 results/
+
+# Created automatically by tools
 venv/
+.venv/
 __pycache__/
+.pytest_cache/
+.vscode/
+.DS_Store
